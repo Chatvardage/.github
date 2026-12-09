@@ -2,8 +2,6 @@
 
 Chatvardage est une plateforme de clavardage. On y crée des serveurs et des salons, on échange des messages privés chiffrés de bout en bout, des vocaux et des fichiers, et on se parle en appel vocal ou vidéo. Elle fonctionne sur le bureau, dans le navigateur et sur mobile.
 
-🌐 **https://chatvardage.xyz** : client web et téléchargement des applications.
-
 | Client de bureau | Navigateur sur téléphone | Application Android |
 | --- | --- | --- |
 | <img src="captures/bureau-salon.png" alt="Salon « général » sur le client de bureau" width="420"> | <img src="captures/web-telephone.png" alt="Même salon dans le navigateur d’un téléphone" width="180"> | <img src="captures/mobile-salon.png" alt="Même salon sur l’application Android" width="180"> |
